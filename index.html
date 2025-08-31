@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Validation in JS HW</title>
+  </head>
+  <body>
+    <h1>validation in JS HW</h1>
+
+    <div class="form">
+      <form action="" id="myForm">
+        <fieldset>
+          <legend>Contact form</legend>
+          <div class="name">
+            <label for="name">Username</label>
+            <input type="text" required />
+          </div>
+          <br />
+          <div class="pass">
+            <label for="password">Password</label>
+            <input type="password" required />
+          </div>
+          <p id="res"></p>
+          <br />
+          <input type="submit" />
+        </fieldset>
+      </form>
+      <div class="ageAPI">
+        <p>enter your age</p>
+        <input type="number" id="age" min="18" max="120" />
+        <button onclick="ageFunct()">OK</button>
+        <p>
+          If the age is low than 18, you are not an adult and if it is more than 120, you are not a human!!
+        </p>
+        <p id="result"></p>
+      </div>
+    </div>
+    <p id="err"></p>
+    <script src="script.js"></script>
+  </body>
+</html>
